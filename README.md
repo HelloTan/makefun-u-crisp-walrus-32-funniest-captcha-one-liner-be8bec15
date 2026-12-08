@@ -1,8 +1,8 @@
 # Funniest CAPTCHA One-Liner
 
-[![make.fun](https://img.shields.io/badge/make.fun-Funniest%20CAPTCHA%20One--Liner-blue)](https://make.fun/c/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
-[![Prize](https://img.shields.io/badge/prize-%242%20total%20%28%241%20for%201st%29-gold)](https://make.fun/c/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
-[![Entry](https://img.shields.io/badge/entry-free-brightgreen)](https://make.fun/c/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
+[![make.fun · u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/HelloTan/makefun-u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/HelloTan/makefun-u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
 
 Entry for the **Funniest CAPTCHA One-Liner** bounty on make.fun, by [@t4nysz](https://make.fun/).
 
